@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الصفحة غير موجودة | جسر - Gisr Initiative</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%230A1929'/%3E%3Cpath d='M6 30C6 30 14 14 24 14C34 14 42 30 42 30' stroke='%23C9A227' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Cpath d='M4 33H44' stroke='%23FFFFFF' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="robots" content="noindex">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --navy:        #0A1929;
+    --green-dark:  #163D18;
+    --gold:        #C9A227;
+    --gold-light:  #E3C25E;
+    --white:       #FFFFFF;
+    --white-70:    rgba(255,255,255,.7);
+    --white-45:    rgba(255,255,255,.45);
+    --font-display: 'Cairo', sans-serif;
+    --font-body:    'Tajawal', sans-serif;
+    --ease: cubic-bezier(.22,.85,.32,1);
+  }
+  *,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+  body{
+    min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; padding:32px; font-family:var(--font-body); color:var(--white);
+    background:
+      radial-gradient(55% 45% at 50% 20%, rgba(201,162,39,.16), transparent 70%),
+      linear-gradient(155deg, var(--navy) 0%, var(--navy) 45%, var(--green-dark) 100%);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{ text-decoration:none; }
+  *:focus-visible{ outline:2.5px solid var(--gold); outline-offset:2px; border-radius:4px; }
+
+  .bridge-icon{ width:84px; height:84px; margin-bottom:28px; opacity:.9; }
+  .error-code{
+    font-family:var(--font-display); font-weight:900; color:var(--gold-light);
+    font-size:clamp(3.5rem, 10vw, 6rem); line-height:1; margin-bottom:10px;
+    background:linear-gradient(90deg, var(--gold-light), var(--gold));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  h1{ font-family:var(--font-display); font-weight:800; font-size:clamp(1.3rem, 2.4vw + 1rem, 1.9rem); margin-bottom:14px; }
+  p{ color:var(--white-70); font-size:1rem; max-width:440px; margin:0 auto 36px; line-height:1.8; }
+
+  .actions{ display:flex; flex-wrap:wrap; gap:14px; justify-content:center; }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px; padding:14px 30px; border-radius:9px;
+    font-family:var(--font-body); font-weight:700; font-size:.95rem;
+    transition:transform .3s var(--ease), box-shadow .3s var(--ease), background .3s var(--ease);
+  }
+  .btn-gold{ background:linear-gradient(135deg, var(--gold-light), var(--gold)); color:var(--navy); box-shadow:0 8px 22px rgba(201,162,39,.25); }
+  .btn-gold:hover{ transform:translateY(-3px); box-shadow:0 14px 30px rgba(201,162,39,.4); }
+  .btn-outline{ border:1.5px solid rgba(255,255,255,.5); color:var(--white); }
+  .btn-outline:hover{ background:rgba(255,255,255,.08); border-color:var(--gold); transform:translateY(-3px); }
+</style>
+</head>
+<body>
+
+  <svg class="bridge-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+    <path d="M6 30 C6 30 14 14 24 14 C34 14 42 30 42 30" stroke="#E3C25E" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M4 33H44" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M16 33V24M24 33V18M32 33V24" stroke="#E3C25E" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+
+  <div class="error-code">404</div>
+  <h1>يبدو أن الجسر انقطع هنا</h1>
+  <p>الصفحة التي تبحث عنها غير موجودة أو تم نقلها. تأكد من الرابط، أو ارجع للصفحة الرئيسية لمواصلة التصفح.</p>
+
+  <div class="actions">
+    <a href="index.html" class="btn btn-gold">العودة للصفحة الرئيسية</a>
+    <a href="contact.html" class="btn btn-outline">تواصل معنا</a>
+  </div>
+
+</body>
+</html>
